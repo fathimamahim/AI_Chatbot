@@ -1,0 +1,7 @@
+Libraries Used:
+
+beautifulsoup4
+requests
+faiss-cpu
+sentence-transformers
+numpy
